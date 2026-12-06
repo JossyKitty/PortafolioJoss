@@ -16,7 +16,7 @@ export class App {
     },
     {
       label: "Acerca de mí",
-      link: "/acerca-de"
+      link: "/acerca-de-mi"
     },
     {
       label: "Portafolio",

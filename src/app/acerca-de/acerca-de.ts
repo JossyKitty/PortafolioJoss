@@ -26,7 +26,7 @@ export class AcercaDe {
     },
     {
       label: 'CV',
-      itemID: 'CV',
+      itemID: 'cv',
       imgSrc: ['ico_cv.webp'],
     },
   ];
