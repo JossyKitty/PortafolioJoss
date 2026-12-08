@@ -12,7 +12,7 @@ export class App {
   pages:IHeaderLink[] = [
     {
       label: "Inicio",
-      link: "/"
+      link: "/landing"
     },
     {
       label: "Acerca de mí",
