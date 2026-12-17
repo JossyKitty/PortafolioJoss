@@ -1,6 +1,16 @@
 <div class="not-found">
+  @for (nube of nubes; track nube.id) {
+    <div class="not-found__nube" [ngStyle]="{
+        'top':nube.top + '%',
+        'scale':nube.scale
+    }"></div>
+  }
   <div class="not-found__container">
-    <button class="not-found__button" aria-label="Página no encontada. ¿Volver a inicio?" (click)="redirect()">
+    <button
+      class="not-found__button"
+      aria-label="Página no encontada. ¿Volver a inicio?"
+      (click)="redirect()"
+    >
       <svg
         aria-hidden="true"
         class="not-found__svg"
